@@ -318,7 +318,7 @@ def play(frames, start, speed):
 # 5. UI
 # ----------------------------------------------------------------------------
 INTRO = """
-# 🚌 Shuttle Stop Crowd Ranking - Merge Sort Visualizer
+#Shuttle Stop Crowd Ranking - Merge Sort Visualizer
 **Goal:** find which campus shuttle stop is most crowded so you know where to send an extra shuttle.
 
 **How to use**
@@ -343,7 +343,7 @@ with gr.Blocks(title="Shuttle Stop Merge Sort") as demo:
             )
             n_random = gr.Slider(3, MAX_STOPS, value=10, step=1, label="Number of random stops")
             with gr.Row():
-                random_btn = gr.Button("🎲 Generate random stops")
+                random_btn = gr.Button("Generate random stops")
                 sort_btn = gr.Button("▶ Sort & visualize", variant="primary")
         with gr.Column(scale=2):
             result_md = gr.Markdown()
